@@ -92,34 +92,36 @@ More information regarding firmware is at the wican-fw repo linked above.
 Also available at `generic-bom.csv`. Costs may vary.  
 Fallen (Hack Club) reviewers check `bom.csv`.
 
-| Designator | Qty | Value | Description | Package | Manufacturer | MPN | Link |
-| :--- | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| `U1` | 1 | `ESP32-S3-WROOM-1-N8` | ESP32-S3 Wi-Fi + BLE MCU (8MB Flash) | Module | Espressif Systems | `ESP32-S3-WROOM-1-N8` | [C2913198](https://jlcpcb.com/partdetail/C2913198) |
-| `U2` | 1 | `SN65HVD230` | 3.3V CAN Transceiver (1 Mbps) | SOIC-8 | Texas Instruments | `SN65HVD230DR` | [C12084](https://jlcpcb.com/partdetail/C12084) |
-| `U3` | 1 | `AP2112K-3.3` | 3.3V 600mA LDO Regulator | SOT-23-5 | Diodes Incorporated | `AP2112K-3.3TRG1` | [C51118](https://jlcpcb.com/partdetail/C51118) |
-| `U4` | 1 | `AP63205WU` | 3.8-32V to 5V 2A Buck Converter | TSOT-23-6 | Diodes Incorporated | `AP63205WU-7` | [C2071056](https://jlcpcb.com/partdetail/C2071056) |
-| `D1` | 1 | `NUP2105L` | Dual 24V CAN ESD/TVS Diode | SOT-23 | onsemi | `NUP2105LT1G` | [C14486](https://jlcpcb.com/partdetail/C14486) |
-| `D2, D3, D4` | 3 | `1N5819WS` | 40V 1A Schottky Diode | SOD-323 | Guangdong Hottech | `1N5819WS` | [C191023](https://jlcpcb.com/partdetail/C191023) |
-| `D5` | 1 | `SMBJ18A` | 18V 600W Unidirectional TVS Diode | SMB | MDD | `SMBJ18A` | [C353379](https://jlcpcb.com/partdetail/C353379) |
-| `F1` | 1 | `500mA` | 30V 500mA Resettable PTC Fuse | 1812 | Jinrui | `JK-MSMD050-30` | [C369168](https://jlcpcb.com/partdetail/C369168) |
-| `L1` | 1 | `4.7uH` | 4.7uH 6A Shielded Power Inductor | 7.3x6.6mm | Sunlord | `MWSA0603S-4R7MT` | [C408447](https://jlcpcb.com/partdetail/C408447) |
-| `J1` | 1 | `CCBDM20` | OBD-II 16-Pin Male Right-Angle (Hand-Solder) | THT | Macchina / Generic | `CCBDM20` | [eBay](https://www.ebay.com/itm/307150583236) |
-| `J2` | 1 | `TYPE-C-31-M-12` | USB 2.0 Type-C Receptacle (16P) | SMD+THT | Korean Hroparts Elec | `TYPE-C-31-M-12` | [C165948](https://jlcpcb.com/partdetail/C165948) |
-| `SW1, SW2` | 2 | `GT-TZ084B-H015-L1` | Tactile Pushbutton Switch (BOOT / RESET) | 5.2x5.2mm | G-Switch | `GT-TZ084B-H015-L1` | [C29780122](https://jlcpcb.com/partdetail/C29780122) |
-| `R1` | 1 | `100R` | 100 Ohm 1% Resistor | 0603 | UNI-ROYAL | `0603WAF1000T5E` | [C22775](https://jlcpcb.com/partdetail/C22775) |
-| `R2, R3` | 2 | `0R` | 0 Ohm Jumper | 0603 | UNI-ROYAL | `0603WAF0000T5E` | [C21189](https://jlcpcb.com/partdetail/C21189) |
-| `R4, R9` | 2 | `10k` | 10 kOhm 1% Resistor | 0603 | UNI-ROYAL | `0603WAF1002T5E` | [C25804](https://jlcpcb.com/partdetail/C25804) |
-| `R5, R6` | 2 | `5.1k` | 5.1 kOhm 1% Resistor | 0603 | UNI-ROYAL | `0603WAF5101T5E` | [C23186](https://jlcpcb.com/partdetail/C23186) |
-| `R7` | 1 | `100k` | 100 kOhm 1% Resistor | 0603 | UNI-ROYAL | `0603WAF1003T5E` | [C25803](https://jlcpcb.com/partdetail/C25803) |
-| `R8` | 1 | `16k` | 16 kOhm 1% Resistor | 0603 | UNI-ROYAL | `0603WAF1602T5E` | [C4210](https://jlcpcb.com/partdetail/C4210) |
-| `C4, C9, C10, C13, C14, C15, C17` | 7 | `100nF` | 100nF 50V X7R Capacitor | 0603 | Yageo | `CC0603KRX7R9BB104` | [C14663](https://jlcpcb.com/partdetail/C14663) |
-| `C5` | 1 | `1uF` | 1uF 50V X5R Capacitor | 0603 | Samsung Electro-Mechanics | `CL10A105KB8NNNC` | [C15849](https://jlcpcb.com/partdetail/C15849) |
-| `C6, C7, C16` | 3 | `10uF` | 10uF 25V X5R Capacitor | 0805 | Samsung Electro-Mechanics | `CL21A106KAYNNNE` | [C15850](https://jlcpcb.com/partdetail/C15850) |
-| `C8` | 1 | `10uF` | 10uF 50V X5R Capacitor | 1206 | Samsung Electro-Mechanics | `CL31A106KBHNNNE` | [C13585](https://jlcpcb.com/partdetail/C13585) |
-| `C11, C12` | 2 | `22uF` | 22uF 16V X5R Capacitor | 0805 | Samsung Electro-Mechanics | `CL21A226MOQNNNE` | [C98190](https://jlcpcb.com/partdetail/C98190) |
-| `Enclosure Screws` | 3 | `M3 x 8 mm` | ISO 7380 M3 x 8 mm Button-Head Socket Cap Screw | M3 x 8 mm | McMaster-Carr / Generic | `91239A113` | [McMaster-Carr](https://www.mcmaster.com/91239A113/) |
-| `Heat-Set Inserts` | 3 | `M3 x 5 x 4 mm` | Voron-Spec M3 x D5.0 x L4.0 mm Brass Heat-Set Insert | M3 x 5 x 4 mm | KB-3D / Generic | `M3x5x4` | [KB-3D](https://kb-3d.com/store/inserts-fasteners-adhesives/278-brass-heat-set-threaded-insert-for-plastic-m3x5x4mm.html) |
-| `3D Print Filament` | 1 | `ASA 1.75 mm` | Unfilled ASA/ABS/PETG 1.75 mm filament for 3D-printed enclosure | 1.75 mm (1 kg) | Polymaker | `Polymaker ASA` | [Polymaker](https://us.polymaker.com/products/polymaker-asa) |
+| Designator | Qty | Value | Description | Package | Manufacturer | MPN | LCSC | Each $ | Total $ | Link |
+| :--- | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
+| `U1` | 2 | `ESP32-S3-WROOM-1-N8` | ESP32-S3 Wi-Fi + BLE MCU (8MB Flash) | Module | Espressif Systems | `ESP32-S3-WROOM-1-N8` | `C2913198` | $4.9100 | $9.8200 | [LCSC](https://www.lcsc.com/product-detail/C2913198.html) |
+| `U2` | 4 | `SN65HVD230` | 3.3V CAN Transceiver (1 Mbps) | SOIC-8 | Texas Instruments | `SN65HVD230DR` | `C12084` | $0.5724 | $2.2896 | [LCSC](https://www.lcsc.com/product-detail/C12084.html) |
+| `U3` | 5 | `AP2112K-3.3` | 3.3V 600mA LDO Regulator (LCSC MOQ 5) | SOT-23-5 | Diodes Incorporated | `AP2112K-3.3TRG1` | `C51118` | $0.1685 | $0.8425 | [LCSC](https://www.lcsc.com/product-detail/C51118.html) |
+| `U4` | 4 | `AP63205WU` | 3.8-32V to 5V 2A Buck Converter | TSOT-23-6 | Diodes Incorporated | `AP63205WU-7` | `C2071056` | $0.4675 | $1.8700 | [LCSC](https://www.lcsc.com/product-detail/C2071056.html) |
+| `D1` | 5 | `NUP2105L` | Dual 24V CAN ESD/TVS Diode (LCSC MOQ 5) | SOT-23 | onsemi | `NUP2105LT1G` | `C14486` | $0.0809 | $0.4045 | [LCSC](https://www.lcsc.com/product-detail/C14486.html) |
+| `D2, D3, D4` | 50 | `1N5819WS` | 40V 1A Schottky Diode (LCSC MOQ 50) | SOD-323 | Guangdong Hottech | `1N5819WS` | `C191023` | $0.0115 | $0.5750 | [LCSC](https://www.lcsc.com/product-detail/C191023.html) |
+| `D5` | 10 | `SMBJ18A` | 18V 600W Unidirectional TVS Diode (LCSC MOQ 10) | SMB (DO-214AA) | Jingdao Microelectronics | `SMBJ18A` | `C353379` | $0.0412 | $0.4120 | [LCSC](https://www.lcsc.com/product-detail/C353379.html) |
+| `F1` | 20 | `500mA` | 30V 500mA Resettable PTC Fuse (LCSC MOQ 20) | 1812 | Jinrui | `JK-MSMD050-30` | `C369168` | $0.0317 | $0.6340 | [LCSC](https://www.lcsc.com/product-detail/C369168.html) |
+| `L1` | 5 | `4.7uH` | 4.7uH 6A Shielded Power Inductor (LCSC MOQ 5) | 7.3x6.6mm | cjiang | `FXL0630-4R7-M` | `C167220` | $0.1695 | $0.8475 | [LCSC](https://www.lcsc.com/product-detail/C167220.html) |
+| `J2` | 5 | `TYPE-C-31-M-12` | USB 2.0 Type-C Receptacle (16P LCSC MOQ 5) | SMD+THT | Korean Hroparts Elec | `TYPE-C-31-M-12` | `C165948` | $0.1737 | $0.8685 | [LCSC](https://www.lcsc.com/product-detail/C165948.html) |
+| `SW1, SW2` | 40 | `GT-TZ084B-H015-L1` | Tactile Pushbutton Switch BOOT/RESET (LCSC MOQ 40) | 5.2x5.2mm | G-Switch | `GT-TZ084B-H015-L1` | `C29780122` | $0.0099 | $0.3960 | [LCSC](https://www.lcsc.com/product-detail/C29780122.html) |
+| `R1` | 100 | `100R` | 100 Ohm 1% Resistor (LCSC MOQ 100) | 0603 | UNI-ROYAL | `0603WAF1000T5E` | `C22775` | $0.0017 | $0.1700 | [LCSC](https://www.lcsc.com/product-detail/C22775.html) |
+| `R2, R3` | 100 | `0R` | 0 Ohm Jumper (100+ tier; MOQ 50) | 0603 | UNI-ROYAL | `0603WAF0000T5E` | `C21189` | $0.0021 | $0.2100 | [LCSC](https://www.lcsc.com/product-detail/C21189.html) |
+| `R4, R9` | 100 | `10k` | 10 kOhm 1% Resistor (LCSC MOQ 100) | 0603 | UNI-ROYAL | `0603WAF1002T5E` | `C25804` | $0.0017 | $0.1700 | [LCSC](https://www.lcsc.com/product-detail/C25804.html) |
+| `R5, R6` | 100 | `5.1k` | 5.1 kOhm 1% Resistor (LCSC MOQ 100) | 0603 | UNI-ROYAL | `0603WAF5101T5E` | `C23186` | $0.0015 | $0.1500 | [LCSC](https://www.lcsc.com/product-detail/C23186.html) |
+| `R7` | 100 | `100k` | 100 kOhm 1% Resistor (LCSC MOQ 100) | 0603 | UNI-ROYAL | `0603WAF1003T5E` | `C25803` | $0.0030 | $0.3000 | [LCSC](https://www.lcsc.com/product-detail/C25803.html) |
+| `R8` | 100 | `16k` | 16 kOhm 1% Resistor (100+ tier) | 0603 | UNI-ROYAL | `0603WAF1602T5E` | `C4210` | $0.0016 | $0.1600 | [LCSC](https://www.lcsc.com/product-detail/C4210.html) |
+| `C4, C9, C10, C13, C14, C15, C17` | 100 | `100nF` | 100nF 50V X7R Capacitor (LCSC MOQ 100) | 0603 | Yageo | `CC0603KRX7R9BB104` | `C14663` | $0.0052 | $0.5200 | [LCSC](https://www.lcsc.com/product-detail/C14663.html) |
+| `C5` | 50 | `1uF` | 1uF 50V X5R Capacitor (LCSC MOQ 50) | 0603 | Samsung Electro-Mechanics | `CL10A105KB8NNNC` | `C15849` | $0.0147 | $0.7350 | [LCSC](https://www.lcsc.com/product-detail/C15849.html) |
+| `C6, C7, C16` | 20 | `10uF` | 10uF 25V X5R Capacitor (LCSC MOQ 20) | 0805 | Samsung Electro-Mechanics | `CL21A106KAYNNNE` | `C15850` | $0.0310 | $0.6200 | [LCSC](https://www.lcsc.com/product-detail/C15850.html) |
+| `C8` | 20 | `10uF` | 10uF 50V X5R Capacitor (LCSC MOQ 20) | 1206 | Samsung Electro-Mechanics | `CL31A106KBHNNNE` | `C13585` | $0.0619 | $1.2380 | [LCSC](https://www.lcsc.com/product-detail/C13585.html) |
+| `C11, C12` | 10 | `22uF` | 22uF 16V X5R Capacitor (LCSC MOQ 10) | 0805 | Samsung Electro-Mechanics | `CL21A226MOQNNNE` | `C98190` | $0.0449 | $0.4490 | [LCSC](https://www.lcsc.com/product-detail/C98190.html) |
+| `J1` | 1 | `CCBDM20` | OBD-II 16-Pin Male Right-Angle (Hand-Solder) | THT | Generic | `CCBDM20` | — | $15.1100 | $15.1100 | [eBay](https://www.ebay.com/itm/307150583236?_trksid=p4375194.c102726.m162918) |
+| `PCB` | 5 | `1.6mm` | Green, HASL (Bare PCB, Self-Assemble) | JLCPCB | JLCPCB | `PCB` | `PCB` | $0.8000 | $4.0000 | [JLCPCB](https://jlcpcb.com) |
+| `Stencil` | 1 | `Standard` | Solder Paste Stencil (Self-Assemble) | JLCPCB | JLCPCB | `Stencil` | `Stencil` | $10.0000 | $10.0000 | [JLCPCB](https://jlcpcb.com) |
+| `Shipping (JLCPCB)` | 1 | `Standard` | JLCPCB Bare PCB + Stencil Shipping | JLCPCB | JLCPCB | `Shipping` | `Shipping` | $10.0000 | $10.0000 | [JLCPCB](https://jlcpcb.com) |
+| `Shipping (LCSC)` | 1 | `Standard` | LCSC Parts Shipping | LCSC | LCSC | `Shipping` | `Shipping` | $10.0000 | $10.0000 | [LCSC](https://www.lcsc.com) |
+| `Tax` | 1 | `Tax` | Sales Tax (10%) | SCCo 10% | SCCo | `TAX` | `TAX` | $7.2792 | $7.2792 | [CDTFA](https://cdtfa.ca.gov/taxes-and-fees/rates.aspx) |
 
 Note: `J1` (the OBD-II port) is not usually available from Macchina, so an alternative from other sites such as [this one from eBay](https://www.ebay.com/itm/307150583236) for ~$15 will work as well.
 
